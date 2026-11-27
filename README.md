@@ -666,49 +666,6 @@ The assessment achieved its primary objectives while identifying additional area
 
 ---
 
-# 10. EVIDENCE APPENDIX
-
-The following evidence should accompany the report.
-
-## M1 – Reconnaissance
-
-- [ ] Whois output.
-- [ ] DNS lookup results.
-- [ ] WhatWeb output.
-- [ ] Nmap or Zenmap results.
-- [ ] wafw00f output.
-- [ ] Screenshots of relevant server responses.
-
-## M2 – Entry-Point Identification
-
-- [ ] Patient login page screenshot.
-- [ ] Patient portal screenshot.
-- [ ] Report download endpoint evidence.
-- [ ] Screenshot of the `/old/` directory listing.
-
-## M3 – Confidential Data Exposure
-
-- [ ] PDF metadata output showing the internal backup comment.
-- [ ] Screenshot of the database backup opened in the browser.
-- [ ] SQL header showing the database name and backup date.
-- [ ] `staff` table structure.
-- [ ] Employee salary records.
-- [ ] `shareholders` table structure.
-- [ ] Shareholder ownership records.
-- [ ] Salary and shareholding calculations.
-- [ ] Separate curl response showing the HTML verification page.
-
-## M4 – Penetration Testing
-
-- [ ] SQL injection request and response.
-- [ ] Evidence of the redirect to the patient portal.
-- [ ] Username enumeration responses.
-- [ ] Database error response.
-- [ ] Evidence of the three retrieved pathology reports, with patient information redacted.
-- [ ] John the Ripper password recovery output, with recovered passwords redacted in any public-facing copy.
-- [ ] Report identifier testing results.
-
----
 
 **FINAL DATA DISCLAIMER**
 
